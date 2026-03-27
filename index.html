@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini CRM Dashboard</title>
+
+  <!-- ✅ CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Mini CRM Dashboard</h1>
+
+  <!-- Add Lead -->
+  <div class="glass">
+    <h2>Add Lead</h2>
+
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="source" placeholder="Source">
+
+    <button onclick="addLead()">Add Lead</button>
+  </div>
+
+  <!-- Search + Filter -->
+  <div class="glass">
+    <input id="search" placeholder="Search by name..." onkeyup="displayLeads()">
+
+    <select id="filter" onchange="displayLeads()">
+      <option value="All">All</option>
+      <option value="New">New</option>
+      <option value="Contacted">Contacted</option>
+      <option value="Converted">Converted</option>
+    </select>
+  </div>
+
+  <!-- Stats -->
+  <div class="glass" id="stats"></div>
+
+  <!-- Leads -->
+  <h2>Leads</h2>
+  <div id="leadsList"></div>
+
+</div>
+
+<!-- ✅ JS Link (MUST be at end) -->
+<script src="script.js"></script>
+
+</body>
+</html>
